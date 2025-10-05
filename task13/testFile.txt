@@ -1,0 +1,10 @@
+orange,10,13
+banana,5,13
+apple,20,13
+pear,7,13
+grape,15,13
+watermelon,2,13
+kiwi,11,13
+mango,8,13
+cherry 5,13
+peach,13,13
